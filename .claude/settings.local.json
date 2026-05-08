@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.datos.gov.co)",
+      "Bash(python secop_explorer.py)"
+    ]
+  }
+}
